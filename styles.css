@@ -1,0 +1,109 @@
+/* ===== Mode Wide (600px) ===== */
+html[data-gemini-mode="wide"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-youtube-loupe"],
+html[data-gemini-mode="wide"] ytd-engagement-panel-section-list-renderer.gemini-panel-target {
+  position: fixed !important;
+  right: 0 !important;
+  top: 56px !important;
+  bottom: 0 !important;
+  width: 600px !important;
+  min-width: 600px !important;
+  max-width: 600px !important;
+  z-index: 99998 !important;
+  background: var(--yt-spec-base-background, #0f0f0f) !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.5) !important;
+  overflow-y: auto !important;
+  border-left: 1px solid #303030 !important;
+}
+
+/* ===== Mode Extra Wide (800px) ===== */
+html[data-gemini-mode="xwide"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-youtube-loupe"],
+html[data-gemini-mode="xwide"] ytd-engagement-panel-section-list-renderer.gemini-panel-target {
+  position: fixed !important;
+  right: 0 !important;
+  top: 56px !important;
+  bottom: 0 !important;
+  width: 800px !important;
+  min-width: 800px !important;
+  max-width: 800px !important;
+  z-index: 99998 !important;
+  background: var(--yt-spec-base-background, #0f0f0f) !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.5) !important;
+  overflow-y: auto !important;
+  border-left: 1px solid #303030 !important;
+}
+
+/* ===== Mode Maximize (50vw) ===== */
+html[data-gemini-mode="max"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-youtube-loupe"],
+html[data-gemini-mode="max"] ytd-engagement-panel-section-list-renderer.gemini-panel-target {
+  position: fixed !important;
+  right: 0 !important;
+  top: 56px !important;
+  bottom: 0 !important;
+  width: 50vw !important;
+  min-width: 50vw !important;
+  max-width: 90vw !important;
+  z-index: 99998 !important;
+  background: var(--yt-spec-base-background, #0f0f0f) !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.5) !important;
+  overflow-y: auto !important;
+  border-left: 1px solid #303030 !important;
+}
+
+/* ===== Mode Full Screen (100% Layar) ===== */
+html[data-gemini-mode="full"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-youtube-loupe"],
+html[data-gemini-mode="full"] ytd-engagement-panel-section-list-renderer.gemini-panel-target {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  min-width: 100vw !important;
+  min-height: 100vh !important;
+  max-width: 100vw !important;
+  max-height: 100vh !important;
+  z-index: 99998 !important; /* Di bawah tombol floating */
+  background: var(--yt-spec-base-background, #0f0f0f) !important;
+  box-shadow: none !important;
+  border: none !important;
+  overflow-y: auto !important;
+  border-radius: 0 !important;
+}
+
+/* ===== Floating Toggle Button ===== */
+#gemini-resizer-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 99999 !important; /* SELALU DI ATAS SEMUA MODE */
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  color: white;
+  border: 2px solid #fff;
+  cursor: pointer;
+  font-size: 22px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+#gemini-resizer-btn:hover { transform: scale(1.1); }
+#gemini-resizer-btn .tooltip {
+  position: absolute;
+  right: 58px;
+  background: rgba(0,0,0,0.9);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  border: 1px solid #444;
+}
+#gemini-resizer-btn:hover .tooltip { opacity: 1; }
