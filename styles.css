@@ -49,20 +49,20 @@ html[data-gemini-mode="max"] ytd-engagement-panel-section-list-renderer.gemini-p
   border-left: 1px solid #303030 !important;
 }
 
-/* ===== Mode Full Screen (100% Layar) ===== */
+/* ===== Mode Full Screen (100% Layar di bawah header) ===== */
 html[data-gemini-mode="full"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-youtube-loupe"],
 html[data-gemini-mode="full"] ytd-engagement-panel-section-list-renderer.gemini-panel-target {
   position: fixed !important;
-  top: 0 !important;
+  top: 56px !important; /* Di bawah header YouTube (56px) */
   left: 0 !important;
   right: 0 !important;
   bottom: 0 !important;
-  width: 100vw !important;
-  height: 100vh !important;
-  min-width: 100vw !important;
-  min-height: 100vh !important;
-  max-width: 100vw !important;
-  max-height: 100vh !important;
+  width: 100% !important;
+  height: calc(100vh - 56px) !important;
+  min-width: 100% !important;
+  min-height: calc(100vh - 56px) !important;
+  max-width: 100% !important;
+  max-height: calc(100vh - 56px) !important;
   z-index: 99998 !important; /* Di bawah tombol floating */
   background: var(--yt-spec-base-background, #0f0f0f) !important;
   box-shadow: none !important;
