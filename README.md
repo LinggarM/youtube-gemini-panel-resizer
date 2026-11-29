@@ -4,7 +4,11 @@ Ekstensi Chrome untuk memperlebar dan memaksimalkan panel **"Tanyakan Gemini"** 
 
 ## 📸 Preview
 
-![Preview Ekstensi](screenshots/screenshot.png)
+**Mode Maximize (50% Lebar Layar)**
+![Mode Maximize](screenshots/screenshot-maximize.png)
+
+**Mode Full Screen (100% Layar)**
+![Mode Full Screen](screenshots/screenshot-fullscreen.png)
 
 ---
 
@@ -44,7 +48,9 @@ gemini-panel-resizer/
 ├── popup.html         # Tampilan menu popup
 ├── popup.js           # Logika menu popup
 ├── icons/             # Ikon ekstensi (16x16, 48x48, 128x128)
-├── screenshots/       # Folder screenshot preview (screenshot.png)
+├── screenshots/       # Folder screenshot preview
+│   ├── screenshot-maximize.png
+│   └── screenshot-fullscreen.png
 └── README.md          # Dokumentasi ini
 ```
 
